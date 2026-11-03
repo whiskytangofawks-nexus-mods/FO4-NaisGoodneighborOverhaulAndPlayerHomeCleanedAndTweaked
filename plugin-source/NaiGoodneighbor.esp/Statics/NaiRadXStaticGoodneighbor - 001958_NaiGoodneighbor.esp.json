@@ -1,0 +1,16 @@
+{
+  "FormKey": "001958:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiRadXStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-4, -4, 0",
+    "Second": "4, 4, 16"
+  },
+  "Model": {
+    "File": "Props\\RadX.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

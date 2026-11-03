@@ -1,0 +1,16 @@
+{
+  "FormKey": "00193D:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiYumYumEggsStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-1, -7, 0",
+    "Second": "1, 7, 10"
+  },
+  "Model": {
+    "File": "SetDressing\\FoodAndFoodWare\\YumYumDeviledEggs.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

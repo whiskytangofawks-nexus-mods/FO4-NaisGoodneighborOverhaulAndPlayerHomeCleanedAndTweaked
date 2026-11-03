@@ -1,0 +1,4 @@
+{"version":1,"steps":[
+{"copy":["NaiGoodneighbor - Main.BA2","NaiGoodneighbor - Textures.BA2"]},
+{"compile":["NaiGoodneighbor.esp"]}
+]}

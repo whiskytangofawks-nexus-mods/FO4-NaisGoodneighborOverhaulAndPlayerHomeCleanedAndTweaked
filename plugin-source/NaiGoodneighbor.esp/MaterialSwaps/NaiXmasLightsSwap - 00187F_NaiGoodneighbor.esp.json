@@ -1,0 +1,19 @@
+{
+  "FormKey": "00187F:NaiGoodneighbor.esp",
+  "VersionControl": 9332,
+  "EditorID": "NaiXmasLightsSwap",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "interiors\\Vault\\VltXmas01.BGSM",
+      "ReplacementMaterial": "NaiMaterials\\Retextures\\NaiVltXmas01.BGSM"
+    },
+    {
+      "OriginalMaterial": "interiors\\Vault\\VltXmas01_LightGlow.BGEM",
+      "ReplacementMaterial": "NaiMaterials\\Retextures\\NaiVltXmas01_LightGlow.BGEM"
+    },
+    {
+      "OriginalMaterial": "interiors\\Vault\\VltXmas01_Lit.BGSM",
+      "ReplacementMaterial": "NaiMaterials\\Retextures\\NaiVltXmas01_Lit.BGSM"
+    }
+  ]
+}

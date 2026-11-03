@@ -1,0 +1,261 @@
+{
+  "FormKey": "005D80:NaiGoodneighbor.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 9318,
+  "EditorID": "NaiGoodneighborPatient06",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-22, -14, 0",
+    "Second": "22, 14, 128"
+  },
+  "Flags": [
+    "AutoCalcStats"
+  ],
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 3
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "7866",
+  "Unknown": 13056,
+  "Factions": [
+    {
+      "Faction": "0035DE:Fallout4.esm"
+    },
+    {
+      "Faction": "0228A8:Fallout4.esm"
+    },
+    {
+      "Faction": "0228A9:Fallout4.esm"
+    },
+    {
+      "Faction": "023325:Fallout4.esm"
+    },
+    {
+      "Faction": "0E1ACD:Fallout4.esm"
+    },
+    {
+      "Faction": "176058:Fallout4.esm"
+    },
+    {
+      "Faction": "176059:Fallout4.esm"
+    },
+    {
+      "Faction": "17605B:Fallout4.esm"
+    },
+    {
+      "Faction": "17605E:Fallout4.esm"
+    },
+    {
+      "Faction": "18310B:Fallout4.esm"
+    },
+    {
+      "Faction": "18310C:Fallout4.esm"
+    },
+    {
+      "Faction": "18310D:Fallout4.esm"
+    },
+    {
+      "Faction": "18310E:Fallout4.esm"
+    }
+  ],
+  "Voice": "00002D:Fallout4.esm",
+  "DefaultTemplate": "005D7B:NaiGoodneighbor.esp",
+  "TemplateActors": {
+    "StatsTemplate": "005D7B:NaiGoodneighbor.esp",
+    "SpellListTemplate": "005D7B:NaiGoodneighbor.esp",
+    "AiDataTemplate": "005D7B:NaiGoodneighbor.esp",
+    "AiPackagesTemplate": "005D7B:NaiGoodneighbor.esp",
+    "BaseDataTemplate": "005D7B:NaiGoodneighbor.esp",
+    "ScriptTemplate": "005D7B:NaiGoodneighbor.esp",
+    "DefPackListTemplate": "005D7B:NaiGoodneighbor.esp",
+    "AttackDataTemplate": "005D7B:NaiGoodneighbor.esp",
+    "KeywordsTemplate": "005D7B:NaiGoodneighbor.esp"
+  },
+  "Race": "013746:Fallout4.esm",
+  "AttackRace": "013746:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "023329:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "02332A:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "Aggressive",
+  "Confidence": "Cautious",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "Packages": [
+    "006520:NaiGoodneighbor.esp"
+  ],
+  "Class": "01326B:Fallout4.esm",
+  "CalculatedHealth": 160,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HeadParts": [
+    "0423AF:Fallout4.esm",
+    "0844A7:Fallout4.esm",
+    "094D05:Fallout4.esm",
+    "11CCBD:Fallout4.esm",
+    "1E55BA:Fallout4.esm"
+  ],
+  "HairColor": "19EE60:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.3333,
+    "Muscular": 0.3333,
+    "Fat": 0.3333
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "116F32:Fallout4.esm",
+  "CrimeFaction": "0228A8:Fallout4.esm",
+  "TextureLighting": "#6B6B7E",
+  "Morphs": [
+    {
+      "Key": 921646612,
+      "Value": 1.0
+    },
+    {
+      "Key": 921646269,
+      "Value": 1.0
+    },
+    {
+      "Key": 921646240,
+      "Value": 1.0
+    },
+    {
+      "Key": 921646602,
+      "Value": 1.0
+    },
+    {
+      "Key": 921646515,
+      "Value": 1.0
+    },
+    {
+      "Key": 921646313,
+      "Value": 1.0
+    },
+    {
+      "Key": 921646610,
+      "Value": 1.0
+    }
+  ],
+  "FaceTintingLayers": [
+    {
+      "DataType": "ValueAndColor",
+      "Index": 1156,
+      "Value": 1.0,
+      "Color": "#006B6B7E",
+      "TemplateColorIndex": 1282
+    }
+  ],
+  "FaceMorphs": [
+    {
+      "Index": 100023,
+      "Position": "0, 0.7, 0.37",
+      "Scale": -0.18
+    },
+    {
+      "Index": 100010,
+      "Position": "0.71999997, -0.25, -0.94",
+      "Scale": 0.13
+    },
+    {
+      "Index": 100001,
+      "Position": "0.19, 0.53999996, -0.65"
+    },
+    {
+      "Index": 100014,
+      "Scale": -0.1
+    },
+    {
+      "Index": 100000,
+      "Position": "0.55, 0.27, 0",
+      "Rotation": "-0.08, 0, 0"
+    },
+    {
+      "Index": 100019,
+      "Position": "0, -0.13, -0.35",
+      "Rotation": "0.29, 0, 0",
+      "Scale": 0.62
+    },
+    {
+      "Index": 100003,
+      "Position": "0.7, 0.42, 0.38",
+      "Scale": -1.0
+    },
+    {
+      "Index": 100016,
+      "Position": "0.6, -0.1, 0",
+      "Rotation": "0, 0, 0.08",
+      "Scale": 0.19
+    },
+    {
+      "Index": 100021,
+      "Rotation": "0, 0, 0.91"
+    },
+    {
+      "Index": 100002,
+      "Position": "-0.65, -0.26999998, -1"
+    },
+    {
+      "Index": 100020,
+      "Scale": -0.2
+    },
+    {
+      "Index": 100022,
+      "Scale": 0.41
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

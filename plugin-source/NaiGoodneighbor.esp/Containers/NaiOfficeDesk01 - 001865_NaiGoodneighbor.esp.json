@@ -1,0 +1,60 @@
+{
+  "FormKey": "001865:NaiGoodneighbor.esp",
+  "MajorRecordFlagsRaw": 134217728,
+  "VersionControl": 9332,
+  "EditorID": "NaiOfficeDesk01",
+  "Fallout4MajorRecordFlags": [
+    "0x8000000"
+  ],
+  "ObjectBounds": {
+    "First": "-66, -33, 0",
+    "Second": "66, 34, 56"
+  },
+  "PreviewTransform": "01AD1D:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Desk"
+  },
+  "Model": {
+    "File": "SetDressing\\Office\\OfficeDesk01.nif",
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "001867:NaiGoodneighbor.esp"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "0C446B:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "1B2B06:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0585A6:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "1081B9:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Flags": [
+    "AllowSoundsWhenAnimation"
+  ],
+  "Keywords": [
+    "249FC6:Fallout4.esm"
+  ],
+  "OpenSound": "0B9A81:Fallout4.esm",
+  "CloseSound": "0B9A82:Fallout4.esm",
+  "MajorFlags": [
+    "NavMeshGenerationBoundingBox"
+  ]
+}

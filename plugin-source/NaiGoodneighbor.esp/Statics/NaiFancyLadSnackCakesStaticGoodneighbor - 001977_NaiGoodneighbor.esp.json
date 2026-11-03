@@ -1,0 +1,16 @@
+{
+  "FormKey": "001977:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiFancyLadSnackCakesStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-1, -6, 0",
+    "Second": "1, 6, 13"
+  },
+  "Model": {
+    "File": "SetDressing\\FoodAndFoodWare\\FancyLadCakes.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

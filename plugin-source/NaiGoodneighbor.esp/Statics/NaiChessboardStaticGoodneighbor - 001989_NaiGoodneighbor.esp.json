@@ -1,0 +1,16 @@
+{
+  "FormKey": "001989:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiChessboardStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-12, -12, 0",
+    "Second": "12, 12, 2"
+  },
+  "Model": {
+    "File": "Props\\Chessboard01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

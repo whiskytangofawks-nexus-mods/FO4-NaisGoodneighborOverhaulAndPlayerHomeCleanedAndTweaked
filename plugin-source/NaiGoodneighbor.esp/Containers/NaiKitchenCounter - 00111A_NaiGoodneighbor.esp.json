@@ -1,0 +1,44 @@
+{
+  "FormKey": "00111A:NaiGoodneighbor.esp",
+  "VersionControl": 9337,
+  "EditorID": "NaiKitchenCounter",
+  "ObjectBounds": {
+    "First": "-57, -23, 0",
+    "Second": "18, 29, 75"
+  },
+  "PreviewTransform": "01AD62:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Counter"
+  },
+  "Model": {
+    "File": "SetDressing\\PlayerHouse\\PlayerHouse_Dresser02.nif",
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "002248:NaiGoodneighbor.esp"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "0585A6:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "1081B9:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0BF428:Fallout4.esm",
+        "Count": 2
+      }
+    }
+  ],
+  "Flags": [
+    "AllowSoundsWhenAnimation"
+  ],
+  "OpenSound": "0B1D35:Fallout4.esm",
+  "CloseSound": "0B1D36:Fallout4.esm"
+}

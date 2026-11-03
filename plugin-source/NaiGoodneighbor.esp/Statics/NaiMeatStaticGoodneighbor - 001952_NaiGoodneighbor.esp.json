@@ -1,0 +1,16 @@
+{
+  "FormKey": "001952:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiMeatStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-36, -14, 0",
+    "Second": "29, 14, 23"
+  },
+  "Model": {
+    "File": "Props\\CreatureParts\\Meat.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

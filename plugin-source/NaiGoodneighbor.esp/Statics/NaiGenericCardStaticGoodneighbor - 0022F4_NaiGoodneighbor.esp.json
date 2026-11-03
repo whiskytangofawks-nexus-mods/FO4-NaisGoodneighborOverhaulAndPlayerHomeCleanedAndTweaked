@@ -1,0 +1,16 @@
+{
+  "FormKey": "0022F4:NaiGoodneighbor.esp",
+  "VersionControl": 9333,
+  "EditorID": "NaiGenericCardStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-5, -3, 0",
+    "Second": "5, 3, 0"
+  },
+  "Model": {
+    "File": "Props\\GenericKeycard01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

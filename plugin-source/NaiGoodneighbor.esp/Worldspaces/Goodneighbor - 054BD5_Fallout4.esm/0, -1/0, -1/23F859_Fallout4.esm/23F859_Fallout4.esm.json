@@ -1,0 +1,19 @@
+{
+  "FormKey": "23F859:Fallout4.esm",
+  "VersionControl": 9337,
+  "Flags": [
+    "HasWater"
+  ],
+  "PreVisFilesTimestamp": 7972,
+  "InPreVisFileOf": "23F85A:Fallout4.esm",
+  "PreCombinedFilesTimestamp": 9337,
+  "Grid": {
+    "Point": "1, -7",
+    "Flags": "-187484672"
+  },
+  "WaterHeight": 3.4028235E+38,
+  "Timestamp": 9337,
+  "UnknownGroupData": 108,
+  "TemporaryTimestamp": 9337,
+  "TemporaryUnknownGroupData": 108
+}

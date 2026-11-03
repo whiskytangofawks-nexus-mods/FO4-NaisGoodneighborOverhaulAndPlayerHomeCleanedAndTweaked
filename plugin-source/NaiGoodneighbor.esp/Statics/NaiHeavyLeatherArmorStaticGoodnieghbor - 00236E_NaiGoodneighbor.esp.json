@@ -1,0 +1,16 @@
+{
+  "FormKey": "00236E:NaiGoodneighbor.esp",
+  "VersionControl": 9333,
+  "EditorID": "NaiHeavyLeatherArmorStaticGoodnieghbor",
+  "ObjectBounds": {
+    "First": "-14, -12, 0",
+    "Second": "14, 20, 4"
+  },
+  "Model": {
+    "File": "Armor\\Leather\\GO_Heavy_Torso.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

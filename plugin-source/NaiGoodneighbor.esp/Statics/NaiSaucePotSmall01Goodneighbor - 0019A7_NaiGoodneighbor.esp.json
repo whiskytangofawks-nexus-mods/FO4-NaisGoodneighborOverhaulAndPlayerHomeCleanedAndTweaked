@@ -1,0 +1,16 @@
+{
+  "FormKey": "0019A7:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiSaucePotSmall01Goodneighbor",
+  "ObjectBounds": {
+    "First": "-5, -15, 0",
+    "Second": "5, 5, 6"
+  },
+  "Model": {
+    "File": "SetDressing\\PlayerHouse_Ruin\\PlayerHouse_Ruin_PotsSauceSmall01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

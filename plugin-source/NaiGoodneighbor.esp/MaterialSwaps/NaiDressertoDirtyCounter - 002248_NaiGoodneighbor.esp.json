@@ -1,0 +1,11 @@
+{
+  "FormKey": "002248:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiDressertoDirtyCounter",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "SetDressing\\PlayerHouse\\PlayerHouse_BedroomDresser01.BGSM",
+      "ReplacementMaterial": "SetDressing\\PlayerHouse_Ruin\\PlayerHouse_Ruin_BedroomDresser01.BGSM"
+    }
+  ]
+}

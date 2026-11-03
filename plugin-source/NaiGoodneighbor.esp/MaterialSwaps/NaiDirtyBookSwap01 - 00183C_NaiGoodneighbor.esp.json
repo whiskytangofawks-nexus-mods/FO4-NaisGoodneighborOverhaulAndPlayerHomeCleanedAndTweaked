@@ -1,0 +1,18 @@
+{
+  "FormKey": "00183C:NaiGoodneighbor.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 9334,
+  "EditorID": "NaiDirtyBookSwap01",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\BookStacks\\BooksClean01.BGSM",
+      "ReplacementMaterial": "NaiMaterials\\Retextures\\NaiBookStack01.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

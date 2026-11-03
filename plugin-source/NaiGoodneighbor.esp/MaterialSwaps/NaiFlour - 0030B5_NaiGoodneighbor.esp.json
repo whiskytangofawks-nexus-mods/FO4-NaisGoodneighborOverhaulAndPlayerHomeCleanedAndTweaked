@@ -1,0 +1,11 @@
+{
+  "FormKey": "0030B5:NaiGoodneighbor.esp",
+  "VersionControl": 9329,
+  "EditorID": "NaiFlour",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Props\\Fertilizer.BGSM",
+      "ReplacementMaterial": "NaiMaterials\\PROPS\\FlourSackLarge.BGSM"
+    }
+  ]
+}

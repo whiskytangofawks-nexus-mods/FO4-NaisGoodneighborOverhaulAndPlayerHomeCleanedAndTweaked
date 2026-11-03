@@ -1,0 +1,16 @@
+{
+  "FormKey": "0022FB:NaiGoodneighbor.esp",
+  "VersionControl": 9333,
+  "EditorID": "NaiCigaretteStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-2, 0, 0",
+    "Second": "2, 0, 0"
+  },
+  "Model": {
+    "File": "Props\\Cigar\\Cigarette_Off.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,11 @@
+{
+  "FormKey": "00190C:NaiGoodneighbor.esp",
+  "VersionControl": 9324,
+  "EditorID": "NaiBookcaseSwap01",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "setdressing\\woodfederalistfurniture01alpha.bgsm",
+      "ReplacementMaterial": "Architecture\\USSConstitution\\ConstitutionBoardsWhiteSolid01.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "FormKey": "0022D3:NaiGoodneighbor.esp",
+  "VersionControl": 9333,
+  "EditorID": "NaiFernLargeCeramicPot01",
+  "ObjectBounds": {
+    "First": "-36, -47, 0",
+    "Second": "38, 37, 55"
+  },
+  "Model": {
+    "File": "NaiMeshes\\Props\\NaiFernLargeCeramicPot01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

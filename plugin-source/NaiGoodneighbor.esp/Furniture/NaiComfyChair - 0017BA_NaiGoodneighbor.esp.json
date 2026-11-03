@@ -1,0 +1,68 @@
+{
+  "FormKey": "0017BA:NaiGoodneighbor.esp",
+  "MajorRecordFlagsRaw": 8208,
+  "VersionControl": 9329,
+  "EditorID": "NaiComfyChair",
+  "Fallout4MajorRecordFlags": [
+    "0x10",
+    "0x2000"
+  ],
+  "ObjectBounds": {
+    "First": "-27, -27, 0",
+    "Second": "27, 25, 77"
+  },
+  "PreviewTransform": "0F9026:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Chair"
+  },
+  "Model": {
+    "File": "Furniture\\MemoryLounge\\MemoryLoungeChair02.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "030BB2:Fallout4.esm",
+    "144A65:Fallout4.esm",
+    "18F692:Fallout4.esm",
+    "12F848:Fallout4.esm"
+  ],
+  "PNAM": "0x00000000",
+  "Flags": [
+    "HasModel"
+  ],
+  "MarkerEntryPoints": [
+    {
+      "Type": [
+        "Sit"
+      ],
+      "Points": [
+        "Front",
+        "Right",
+        "Left"
+      ]
+    }
+  ],
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "WBDTDataTypeState": [
+    "Break0"
+  ],
+  "MajorFlags": [
+    "0x10",
+    "0x2000"
+  ]
+}

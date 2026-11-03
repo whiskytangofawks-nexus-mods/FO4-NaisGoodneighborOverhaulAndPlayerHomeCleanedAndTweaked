@@ -1,0 +1,22 @@
+{
+  "FormKey": "001914:NaiGoodneighbor.esp",
+  "VersionControl": 9334,
+  "EditorID": "NaiWasherGoodneighbor",
+  "ObjectBounds": {
+    "First": "-31, -47, 0",
+    "Second": "29, 39, 78"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Washer"
+  },
+  "Model": {
+    "File": "SetDressing\\PlayerHouse_Ruin\\PlayerHouse_Ruin_Washer01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Flags": [
+    "AllowSoundsWhenAnimation"
+  ],
+  "OpenSound": "0B1D38:Fallout4.esm",
+  "CloseSound": "0B1D37:Fallout4.esm"
+}

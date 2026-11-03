@@ -1,0 +1,16 @@
+{
+  "FormKey": "001964:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiGarageWrench03StaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-3, -16, -1",
+    "Second": "3, 16, 0"
+  },
+  "Model": {
+    "File": "Props\\Garage\\WrenchGarage03.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

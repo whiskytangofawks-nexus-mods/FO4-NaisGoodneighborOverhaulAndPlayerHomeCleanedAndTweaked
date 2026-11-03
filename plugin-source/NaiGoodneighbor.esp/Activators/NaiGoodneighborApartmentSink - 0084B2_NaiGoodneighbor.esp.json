@@ -1,0 +1,62 @@
+{
+  "FormKey": "0084B2:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiGoodneighborApartmentSink",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "drinkFromFountainScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ahhhSoundFemale"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ahhhSoundMale",
+            "Object": "0B24A4:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FountainStart",
+            "Object": "0B24A3:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "chockingSoundMale",
+            "Object": "0B24A5:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "drinkingSound",
+            "Object": "0B24A2:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "spellOnDrink",
+            "Object": "0B1ECD:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-22, -39, -5",
+    "Second": "22, 16, 83"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Sink"
+  },
+  "Model": {
+    "File": "SetDressing\\Vault\\Vault_Sink_01.nif",
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "00224A:NaiGoodneighbor.esp"
+  },
+  "MarkerColor": "#00CC4C33",
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Drink"
+  },
+  "Flags": []
+}

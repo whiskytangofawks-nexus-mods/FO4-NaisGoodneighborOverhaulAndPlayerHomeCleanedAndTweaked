@@ -1,0 +1,12 @@
+{
+  "FormKey": "001866:NaiGoodneighbor.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 9332,
+  "EditorID": "CustomMaterialSwap01004EC6DUPLICATE001",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

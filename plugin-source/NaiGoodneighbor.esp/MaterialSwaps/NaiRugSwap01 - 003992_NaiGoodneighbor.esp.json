@@ -1,0 +1,11 @@
+{
+  "FormKey": "003992:NaiGoodneighbor.esp",
+  "VersionControl": 9334,
+  "EditorID": "NaiRugSwap01",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "NaiMaterials\\Furniture\\DiamondRug.BGSM",
+      "ReplacementMaterial": "NaiMaterials\\Furniture\\FloralRug.BGSM"
+    }
+  ]
+}

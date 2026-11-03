@@ -1,0 +1,16 @@
+{
+  "FormKey": "0031C2:NaiGoodneighbor.esp",
+  "VersionControl": 9332,
+  "EditorID": "NaiTileBlock01",
+  "ObjectBounds": {
+    "First": "-127, -8, 0",
+    "Second": "-1, 8, 255"
+  },
+  "Model": {
+    "File": "NaiMeshes\\architecture\\NaiTileBlock.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

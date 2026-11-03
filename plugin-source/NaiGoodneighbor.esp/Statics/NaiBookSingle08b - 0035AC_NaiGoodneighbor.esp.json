@@ -1,0 +1,16 @@
+{
+  "FormKey": "0035AC:NaiGoodneighbor.esp",
+  "VersionControl": 9337,
+  "EditorID": "NaiBookSingle08b",
+  "ObjectBounds": {
+    "First": "-2, -21, -13",
+    "Second": "2, 0, 13"
+  },
+  "Model": {
+    "File": "NaiMeshes\\RetexturedGameItems\\PrewarBookSingle08.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

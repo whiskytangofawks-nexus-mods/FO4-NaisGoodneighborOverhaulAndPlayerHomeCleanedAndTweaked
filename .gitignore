@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/build.json
+!/plugin-source/
+!/plugin-source/**
+!/Nai's\ Goodneighbor\ Overhaul\ and\ Player\ Home\ (Cleaned\ and\ Tweaked).manifest.json
+/NaiGoodneighbor\ -\ Main.BA2
+/NaiGoodneighbor\ -\ Textures.BA2

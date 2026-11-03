@@ -1,0 +1,16 @@
+{
+  "FormKey": "001954:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiBathrobeStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-15, -18, 0",
+    "Second": "15, 22, 12"
+  },
+  "Model": {
+    "File": "Clothes\\Bathrobe\\OutfitGO.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

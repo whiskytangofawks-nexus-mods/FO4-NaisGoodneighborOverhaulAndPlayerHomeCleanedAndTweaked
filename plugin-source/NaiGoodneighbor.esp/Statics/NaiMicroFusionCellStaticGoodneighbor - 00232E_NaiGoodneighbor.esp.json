@@ -1,0 +1,16 @@
+{
+  "FormKey": "00232E:NaiGoodneighbor.esp",
+  "VersionControl": 9333,
+  "EditorID": "NaiMicroFusionCellStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-1, -1, 0",
+    "Second": "1, 1, 5"
+  },
+  "Model": {
+    "File": "Ammo\\LaserAmmo\\MicroFusionCell.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

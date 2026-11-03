@@ -1,0 +1,16 @@
+{
+  "FormKey": "0019BD:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiDuctTapeThreePackStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-4, -5, 0",
+    "Second": "4, 4, 14"
+  },
+  "Model": {
+    "File": "Props\\DuctTapeThreePack.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

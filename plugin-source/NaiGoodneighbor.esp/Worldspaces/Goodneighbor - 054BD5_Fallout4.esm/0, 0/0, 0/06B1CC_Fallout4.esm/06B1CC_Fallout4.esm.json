@@ -1,0 +1,26 @@
+{
+  "FormKey": "06B1CC:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 9337,
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "HasWater"
+  ],
+  "PreVisFilesTimestamp": 7972,
+  "InPreVisFileOf": "06B1CC:Fallout4.esm",
+  "PreCombinedFilesTimestamp": 9337,
+  "Grid": {
+    "Flags": "-187484672"
+  },
+  "WaterHeight": 3.4028235E+38,
+  "Timestamp": 9337,
+  "UnknownGroupData": 108,
+  "TemporaryTimestamp": 9337,
+  "TemporaryUnknownGroupData": 108,
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "FormKey": "001798:NaiGoodneighbor.esp",
+  "VersionControl": 9335,
+  "EditorID": "NaiLightsOff",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "SetDressing\\flourescentlight01on.bgsm",
+      "ReplacementMaterial": "SetDressing\\FlourescentLight01Off.BGSM"
+    },
+    {
+      "OriginalMaterial": "SetDressing\\lightfixtureglass01on.bgsm",
+      "ReplacementMaterial": "setdressing\\lightfixtureglass01off.bgsm"
+    }
+  ]
+}

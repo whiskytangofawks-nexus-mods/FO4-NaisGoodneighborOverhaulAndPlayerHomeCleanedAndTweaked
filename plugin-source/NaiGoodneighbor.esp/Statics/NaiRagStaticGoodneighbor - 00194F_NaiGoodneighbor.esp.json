@@ -1,0 +1,16 @@
+{
+  "FormKey": "00194F:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiRagStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-5, -9, 0",
+    "Second": "5, 9, 2"
+  },
+  "Model": {
+    "File": "Props\\Rag01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

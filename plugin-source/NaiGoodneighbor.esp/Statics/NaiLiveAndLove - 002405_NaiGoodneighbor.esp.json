@@ -1,0 +1,17 @@
+{
+  "FormKey": "002405:NaiGoodneighbor.esp",
+  "VersionControl": 9337,
+  "EditorID": "NaiLiveAndLove",
+  "ObjectBounds": {
+    "First": "-8, 0, -12",
+    "Second": "8, 0, 11"
+  },
+  "PreviewTransform": "1E2EAD:Fallout4.esm",
+  "Model": {
+    "File": "NaiMeshes\\RetexturedGameItems\\MagazineLiveandLove01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

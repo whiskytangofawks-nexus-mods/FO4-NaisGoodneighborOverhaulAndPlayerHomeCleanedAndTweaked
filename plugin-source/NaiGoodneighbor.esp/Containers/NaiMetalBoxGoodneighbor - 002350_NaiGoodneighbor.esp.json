@@ -1,0 +1,40 @@
+{
+  "FormKey": "002350:NaiGoodneighbor.esp",
+  "MajorRecordFlagsRaw": 134217728,
+  "VersionControl": 9333,
+  "EditorID": "NaiMetalBoxGoodneighbor",
+  "Fallout4MajorRecordFlags": [
+    "0x8000000"
+  ],
+  "ObjectBounds": {
+    "First": "-39, -24, 0",
+    "Second": "40, 24, 40"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Armor Chest"
+  },
+  "Model": {
+    "File": "SetDressing\\MetalBox\\MetalBox.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "0585A6:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "1081B9:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "OpenSound": "1AE684:Fallout4.esm",
+  "CloseSound": "1AE683:Fallout4.esm",
+  "MajorFlags": [
+    "NavMeshGenerationBoundingBox"
+  ]
+}

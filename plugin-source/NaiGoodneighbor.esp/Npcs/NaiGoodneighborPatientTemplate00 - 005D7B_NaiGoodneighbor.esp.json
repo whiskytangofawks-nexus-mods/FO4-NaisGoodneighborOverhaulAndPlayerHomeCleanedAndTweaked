@@ -1,0 +1,330 @@
+{
+  "FormKey": "005D7B:NaiGoodneighbor.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 9318,
+  "EditorID": "NaiGoodneighborPatientTemplate00",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-22, -14, 0",
+    "Second": "22, 14, 128"
+  },
+  "Flags": [
+    "AutoCalcStats"
+  ],
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 3
+  },
+  "DispositionBase": 35,
+  "Unknown": 16255,
+  "Factions": [
+    {
+      "Faction": "0035DE:Fallout4.esm"
+    },
+    {
+      "Faction": "0228A8:Fallout4.esm"
+    },
+    {
+      "Faction": "0228A9:Fallout4.esm"
+    },
+    {
+      "Faction": "023325:Fallout4.esm"
+    },
+    {
+      "Faction": "0E1ACD:Fallout4.esm"
+    }
+  ],
+  "Voice": "00002D:Fallout4.esm",
+  "Race": "013746:Fallout4.esm",
+  "AttackRace": "013746:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "023329:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "02332A:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "Aggressive",
+  "Confidence": "Cautious",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "Packages": [
+    "006520:NaiGoodneighbor.esp"
+  ],
+  "Class": "01326B:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Patient"
+  },
+  "CalculatedHealth": 160,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HeadParts": [
+    "01EEBB:Fallout4.esm",
+    "01F735:Fallout4.esm",
+    "02B891:Fallout4.esm",
+    "0423AF:Fallout4.esm",
+    "051631:Fallout4.esm",
+    "0844A7:Fallout4.esm",
+    "0B3DBE:Fallout4.esm",
+    "0B3DBF:Fallout4.esm",
+    "11CCBD:Fallout4.esm",
+    "135AA2:Fallout4.esm"
+  ],
+  "HairColor": "0A042C:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.3137,
+    "Muscular": 0.3526,
+    "Fat": 0.3337
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "14D253:Fallout4.esm",
+  "CrimeFaction": "0228A8:Fallout4.esm",
+  "TextureLighting": "#E9DAD8",
+  "Morphs": [
+    {
+      "Key": 921646274,
+      "Value": 1.0
+    },
+    {
+      "Key": 921646503,
+      "Value": 1.0
+    },
+    {
+      "Key": 921646299,
+      "Value": 1.0
+    },
+    {
+      "Key": 921646311,
+      "Value": 1.0
+    }
+  ],
+  "FaceTintingLayers": [
+    {
+      "DataType": "ValueAndColor",
+      "Index": 1202,
+      "Value": 0.52,
+      "Color": "#00000000",
+      "TemplateColorIndex": 1202
+    },
+    {
+      "DataType": "ValueAndColor",
+      "Index": 1167,
+      "Value": 0.22,
+      "Color": "#00485271",
+      "TemplateColorIndex": -1
+    },
+    {
+      "DataType": "Value",
+      "Index": 1230,
+      "TENDDataTypeState": [
+        "Break0"
+      ]
+    },
+    {
+      "DataType": "Value",
+      "Index": 1228,
+      "Value": 1.0,
+      "TENDDataTypeState": [
+        "Break0"
+      ]
+    },
+    {
+      "DataType": "ValueAndColor",
+      "Index": 1156,
+      "Value": 1.0,
+      "Color": "#00E9DAD8",
+      "TemplateColorIndex": 1158
+    },
+    {
+      "DataType": "Value",
+      "Index": 1185,
+      "Value": 0.42,
+      "TENDDataTypeState": [
+        "Break0"
+      ]
+    }
+  ],
+  "BodyMorphRegionValues": {
+    "Head": 0.7
+  },
+  "FaceMorphs": [
+    {
+      "Index": 0,
+      "Position": "0.11431232, 0.09978045, 0.22834198",
+      "Rotation": "-0.3405228, 0, 0"
+    },
+    {
+      "Index": 921646277,
+      "Position": "-0.033352427, 0.117931254, -0.3470409",
+      "Rotation": "0, 0, 0.17470954"
+    },
+    {
+      "Index": 10,
+      "Position": "-0.26785615, -0.08782751, -0.07325197"
+    },
+    {
+      "Index": 1,
+      "Position": "0.32657787, 0.39451188, 0.22600044"
+    },
+    {
+      "Index": 921646276,
+      "Position": "-0.3636544, -0.1928648, -0.32336175"
+    },
+    {
+      "Index": 921646266,
+      "Position": "-0.36175948, -0.014144783, -0.11480734"
+    },
+    {
+      "Index": 921646279,
+      "Position": "0, -0.27724788, 0.17855081",
+      "Scale": 0.09635508
+    },
+    {
+      "Index": 9,
+      "Position": "0, 0.057893578, 0.18928936",
+      "Scale": -0.31820866
+    },
+    {
+      "Index": 2,
+      "Position": "0.11905319, 0.08874961, 0.18424481"
+    },
+    {
+      "Index": 921646278,
+      "Position": "0, 0.022679139, -0.15791246",
+      "Scale": 0.0025100913
+    },
+    {
+      "Index": 921646267,
+      "Position": "0, -0.061317086, 0.1910771"
+    },
+    {
+      "Index": 3,
+      "Position": "-0.33588913, -0.14501274, -0.32401136"
+    },
+    {
+      "Index": 8,
+      "Position": "-0.36644965, -0.11278367, -0.2565608"
+    },
+    {
+      "Index": 921646272,
+      "Position": "0, -0.009175221, 0.28075683"
+    },
+    {
+      "Index": 921646269,
+      "Position": "0.33917248, 0.20633113, -0.04930152",
+      "Scale": 0.033428483
+    },
+    {
+      "Index": 5,
+      "Position": "0, -0.27243114, 0.22994798",
+      "Rotation": "0, 0.19949526, 0",
+      "Scale": -0.1928408
+    },
+    {
+      "Index": 921646268,
+      "Position": "0, -0.21972229, 0.16805008"
+    },
+    {
+      "Index": 25,
+      "Position": "0, 0.21306336, -0.25687185"
+    },
+    {
+      "Index": 26,
+      "Position": "-0.3861379, 0.051577535, 0.028488578"
+    },
+    {
+      "Index": 4,
+      "Position": "0, 0, -0.15520883",
+      "Scale": -0.006419674
+    },
+    {
+      "Index": 27,
+      "Position": "-0.09051465, -0.29198113, -0.28694725"
+    },
+    {
+      "Index": 7,
+      "Position": "0.2797798, 0.34885567, 0.37197486"
+    },
+    {
+      "Index": 921646271,
+      "Position": "0.24374431, 0.27955657, -0.34447664",
+      "Rotation": "-0.13781126, 0, 0.07844924",
+      "Scale": -0.14923738
+    },
+    {
+      "Index": 921646274,
+      "Position": "0, 0.36699682, -0.18886092"
+    },
+    {
+      "Index": 6,
+      "Position": "-0.33485907, -0.34148055, -0.059655543"
+    },
+    {
+      "Index": 921646273,
+      "Position": "0.120112695, -0.35589966, -0.16557235",
+      "Scale": 0.038906965
+    },
+    {
+      "Index": 921646275,
+      "Position": "-0.13983732, -0.14203097, -0.24294285",
+      "Scale": -0.04991518
+    },
+    {
+      "Index": 921646270,
+      "Position": "0, 0, 0.19460613"
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "FormKey": "00195C:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiSmithingHammerStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-2, -7, 0",
+    "Second": "2, 7, 1"
+  },
+  "Model": {
+    "File": "Props\\SmithingTools\\SmithingToolHammer01A.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

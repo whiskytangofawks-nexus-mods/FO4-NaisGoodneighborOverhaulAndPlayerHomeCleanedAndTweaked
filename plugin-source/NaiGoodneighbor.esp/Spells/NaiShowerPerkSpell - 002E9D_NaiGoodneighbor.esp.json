@@ -1,0 +1,24 @@
+{
+  "FormKey": "002E9D:NaiGoodneighbor.esp",
+  "VersionControl": 9335,
+  "EditorID": "NaiShowerPerkSpell",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Squeaky Clean!"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CastType": "FireAndForget",
+  "Effects": [
+    {
+      "BaseEffect": "002E9B:NaiGoodneighbor.esp",
+      "Data": {
+        "Magnitude": 1.0,
+        "Duration": 7200
+      }
+    }
+  ]
+}

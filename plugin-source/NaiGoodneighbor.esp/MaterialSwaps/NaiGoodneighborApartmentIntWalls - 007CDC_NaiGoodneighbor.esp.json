@@ -1,0 +1,11 @@
+{
+  "FormKey": "007CDC:NaiGoodneighbor.esp",
+  "VersionControl": 9321,
+  "EditorID": "NaiGoodneighborApartmentIntWalls",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "architecture\\buildings\\plaster02.bgsm",
+      "ReplacementMaterial": "interiors\\building\\MemoryDenWall01.bgsm"
+    }
+  ]
+}

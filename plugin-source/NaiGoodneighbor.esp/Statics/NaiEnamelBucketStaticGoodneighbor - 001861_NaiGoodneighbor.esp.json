@@ -1,0 +1,16 @@
+{
+  "FormKey": "001861:NaiGoodneighbor.esp",
+  "VersionControl": 9332,
+  "EditorID": "NaiEnamelBucketStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-16, -19, 0",
+    "Second": "16, 14, 26"
+  },
+  "Model": {
+    "File": "Props\\BucketsAndBaskets\\EnamelBucket.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

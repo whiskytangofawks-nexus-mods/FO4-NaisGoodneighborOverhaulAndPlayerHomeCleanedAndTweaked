@@ -1,0 +1,16 @@
+{
+  "FormKey": "0031DE:NaiGoodneighbor.esp",
+  "VersionControl": 9325,
+  "EditorID": "Eli_BarTableRedone",
+  "ObjectBounds": {
+    "First": "-59, -33, 0",
+    "Second": "35, 33, 79"
+  },
+  "Model": {
+    "File": "NaiMeshes\\furniture\\ElisBarCounterReDone.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

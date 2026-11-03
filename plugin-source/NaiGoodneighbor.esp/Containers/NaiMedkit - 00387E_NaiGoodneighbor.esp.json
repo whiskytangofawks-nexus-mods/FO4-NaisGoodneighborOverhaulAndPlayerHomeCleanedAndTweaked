@@ -1,0 +1,32 @@
+{
+  "FormKey": "00387E:NaiGoodneighbor.esp",
+  "VersionControl": 9329,
+  "EditorID": "NaiMedkit",
+  "ObjectBounds": {
+    "First": "-17, -10, 0",
+    "Second": "18, 12, 14"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "First Aid"
+  },
+  "Model": {
+    "File": "SetDressing\\FirstAidKit\\FirstAidKitWhite.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "06D4AC:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Flags": [
+    "AllowSoundsWhenAnimation"
+  ],
+  "Keywords": [
+    "184462:Fallout4.esm"
+  ],
+  "TakeAllSound": "089E3B:Fallout4.esm"
+}

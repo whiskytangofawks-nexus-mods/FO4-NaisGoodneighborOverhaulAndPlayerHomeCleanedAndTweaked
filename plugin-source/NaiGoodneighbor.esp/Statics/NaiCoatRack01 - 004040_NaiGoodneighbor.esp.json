@@ -1,0 +1,16 @@
+{
+  "FormKey": "004040:NaiGoodneighbor.esp",
+  "VersionControl": 9329,
+  "EditorID": "NaiCoatRack01",
+  "ObjectBounds": {
+    "First": "-28, -17, -81",
+    "Second": "20, 15, 131"
+  },
+  "Model": {
+    "File": "NaiMeshes\\furniture\\NaiCoatRack01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

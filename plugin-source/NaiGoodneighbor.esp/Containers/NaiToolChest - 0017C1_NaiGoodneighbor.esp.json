@@ -1,0 +1,43 @@
+{
+  "FormKey": "0017C1:NaiGoodneighbor.esp",
+  "VersionControl": 9332,
+  "EditorID": "NaiToolChest",
+  "ObjectBounds": {
+    "First": "-17, -26, 0",
+    "Second": "17, 25, 97"
+  },
+  "PreviewTransform": "1B4AD6:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Tool Chest"
+  },
+  "Model": {
+    "File": "SetDressing\\Toolbox\\ToolChest.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "21E0AC:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0585A6:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "1081B9:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Keywords": [
+    "184462:Fallout4.esm"
+  ],
+  "OpenSound": "1B0652:Fallout4.esm",
+  "CloseSound": "1B0653:Fallout4.esm"
+}

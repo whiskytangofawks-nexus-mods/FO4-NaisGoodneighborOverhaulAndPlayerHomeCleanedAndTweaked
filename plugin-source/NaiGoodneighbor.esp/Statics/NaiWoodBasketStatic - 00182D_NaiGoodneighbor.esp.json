@@ -1,0 +1,16 @@
+{
+  "FormKey": "00182D:NaiGoodneighbor.esp",
+  "VersionControl": 9332,
+  "EditorID": "NaiWoodBasketStatic",
+  "ObjectBounds": {
+    "First": "-21, -22, 0",
+    "Second": "21, 22, 23"
+  },
+  "Model": {
+    "File": "Props\\BucketsAndBaskets\\WoodBasket.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

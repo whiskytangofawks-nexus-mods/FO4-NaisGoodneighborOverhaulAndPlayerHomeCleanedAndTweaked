@@ -1,0 +1,16 @@
+{
+  "FormKey": "003093:NaiGoodneighbor.esp",
+  "VersionControl": 9329,
+  "EditorID": "NaiTinCanStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-4, -4, 0",
+    "Second": "4, 4, 11"
+  },
+  "Model": {
+    "File": "SetDressing\\Rubble\\TinCan01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

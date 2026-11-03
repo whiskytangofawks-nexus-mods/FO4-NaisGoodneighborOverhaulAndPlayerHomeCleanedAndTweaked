@@ -1,0 +1,11 @@
+{
+  "FormKey": "00224A:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiSinkSwap",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "SetDressing\\Vault\\Vault_Sink_01.BGSM",
+      "ReplacementMaterial": "SetDressing\\Building\\SinkBroken01.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "FormKey": "00197B:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiCannedDogFoodStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-5, -5, 0",
+    "Second": "5, 5, 11"
+  },
+  "Model": {
+    "File": "SetDressing\\FoodAndFoodWare\\DogFood.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,16 @@
+{
+  "FormKey": "004042:NaiGoodneighbor.esp",
+  "VersionControl": 9329,
+  "EditorID": "VVITCH_GoAway01",
+  "ObjectBounds": {
+    "First": "-29, -18, 0",
+    "Second": "29, 18, 0"
+  },
+  "Model": {
+    "File": "NaiMeshes\\OtherModdersStuff\\nomadwarmachine\\VVITCH_GoAway01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

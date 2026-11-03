@@ -1,0 +1,16 @@
+{
+  "FormKey": "002368:NaiGoodneighbor.esp",
+  "VersionControl": 9333,
+  "EditorID": "NaiArmorCoatStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-16, -22, 0",
+    "Second": "16, 15, 11"
+  },
+  "Model": {
+    "File": "Meshes\\Armor\\ArmoredCoat\\OutfitGO.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

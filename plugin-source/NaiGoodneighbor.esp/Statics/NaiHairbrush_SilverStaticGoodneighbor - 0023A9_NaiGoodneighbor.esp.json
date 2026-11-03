@@ -1,0 +1,16 @@
+{
+  "FormKey": "0023A9:NaiGoodneighbor.esp",
+  "VersionControl": 9333,
+  "EditorID": "NaiHairbrush_SilverStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-4, -6, 0",
+    "Second": "4, 16, 3"
+  },
+  "Model": {
+    "File": "Props\\Hairbrush_Silver.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

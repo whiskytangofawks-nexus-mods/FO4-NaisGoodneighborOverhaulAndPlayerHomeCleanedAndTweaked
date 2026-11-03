@@ -1,0 +1,16 @@
+{
+  "FormKey": "0022F8:NaiGoodneighbor.esp",
+  "VersionControl": 9333,
+  "EditorID": "NaiCigarCartonStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-5, -6, -2",
+    "Second": "5, 6, 2"
+  },
+  "Model": {
+    "File": "Props\\Cigar\\CigarCarton.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,16 @@
+{
+  "FormKey": "00234D:NaiGoodneighbor.esp",
+  "VersionControl": 9333,
+  "EditorID": "NaiSequinDressStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-20, -20, 1",
+    "Second": "20, 17, 9"
+  },
+  "Model": {
+    "File": "Clothes\\SlinkyDress\\GO_SequinDress.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

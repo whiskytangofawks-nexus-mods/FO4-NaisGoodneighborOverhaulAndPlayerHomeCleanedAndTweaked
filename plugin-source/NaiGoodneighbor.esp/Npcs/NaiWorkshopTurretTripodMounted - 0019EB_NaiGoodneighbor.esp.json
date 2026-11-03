@@ -1,0 +1,176 @@
+{
+  "FormKey": "0019EB:NaiGoodneighbor.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 9332,
+  "EditorID": "NaiWorkshopTurretTripodMounted",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "workshopobjectactorscript"
+      },
+      {
+        "Name": "workshopobjectscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-59, -59, 0",
+    "Second": "59, 59, 97"
+  },
+  "PreviewTransform": "112E6F:Fallout4.esm",
+  "Flags": [
+    "Essential",
+    "AutoCalcStats",
+    "DoesntAffectStealthMeter",
+    "NoActivationOrHellos",
+    "Invulnerable"
+  ],
+  "XpValueOffset": 100,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 100
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3369",
+  "Unknown": 15820,
+  "Factions": [
+    {
+      "Faction": "01C21C:Fallout4.esm"
+    },
+    {
+      "Faction": "0337F3:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "0C5363:Fallout4.esm",
+  "Voice": "0CE9A1:Fallout4.esm",
+  "DefaultTemplate": "24A0A4:Fallout4.esm",
+  "TemplateActors": {
+    "TraitTemplate": "24A0A4:Fallout4.esm",
+    "SpellListTemplate": "24A0A4:Fallout4.esm",
+    "AiPackagesTemplate": "24A0A4:Fallout4.esm",
+    "InventoryTemplate": "24A0A4:Fallout4.esm",
+    "DefPackListTemplate": "0B3036:Fallout4.esm",
+    "AttackDataTemplate": "24A0A4:Fallout4.esm"
+  },
+  "Race": "0B1F08:Fallout4.esm",
+  "FarAwayModel": "0B1F09:Fallout4.esm",
+  "AttackRace": "0A563A:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2776:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "1504FC:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm",
+      "Value": 2.0
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm",
+      "Value": 8.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm",
+      "Value": 8.0
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "000333:Fallout4.esm",
+      "Value": 8.0
+    },
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 140.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 25.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 45.0
+    }
+  ],
+  "NativeTerminal": "0F9E19:Fallout4.esm",
+  "Items": [
+    {
+      "Item": {
+        "Item": "0BB6C0:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "Aggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsFriendsAndAllies",
+  "Keywords": [
+    "12FC5E:Fallout4.esm"
+  ],
+  "Class": "123E18:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Heavy Machinegun Turret"
+  },
+  "CalculatedHealth": 645,
+  "CalculatedActionPoints": 100,
+  "FarAwayModelDistance": 200,
+  "GearedUpWeapons": 1,
+  "Unused": 54,
+  "HairColor": "0A042E:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

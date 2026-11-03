@@ -1,0 +1,45 @@
+{
+  "FormKey": "00228C:NaiGoodneighbor.esp",
+  "MajorRecordFlagsRaw": 134217728,
+  "VersionControl": 9333,
+  "EditorID": "NaiCigaretteMachine01Goodneighbor",
+  "Fallout4MajorRecordFlags": [
+    "0x8000000"
+  ],
+  "ObjectBounds": {
+    "First": "-26, -22, 0",
+    "Second": "34, 21, 111"
+  },
+  "PreviewTransform": "1B8823:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cigarette Machine"
+  },
+  "Model": {
+    "File": "SetDressing\\CigaretteMachine\\CigaretteMachine.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "0585A6:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0A0F5C:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Flags": [
+    "AllowSoundsWhenAnimation"
+  ],
+  "OpenSound": "055E8F:Fallout4.esm",
+  "CloseSound": "055E90:Fallout4.esm",
+  "TakeAllSound": "055E91:Fallout4.esm",
+  "MajorFlags": [
+    "NavMeshGenerationBoundingBox"
+  ]
+}

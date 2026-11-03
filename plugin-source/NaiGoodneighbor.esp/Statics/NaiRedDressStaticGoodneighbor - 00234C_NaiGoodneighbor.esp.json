@@ -1,0 +1,16 @@
+{
+  "FormKey": "00234C:NaiGoodneighbor.esp",
+  "VersionControl": 9333,
+  "EditorID": "NaiRedDressStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-16, -18, 1",
+    "Second": "16, 17, 9"
+  },
+  "Model": {
+    "File": "Clothes\\SlinkyDress\\GO_RedDress.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

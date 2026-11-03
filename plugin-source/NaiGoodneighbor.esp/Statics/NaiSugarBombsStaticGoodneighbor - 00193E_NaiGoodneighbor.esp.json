@@ -1,0 +1,16 @@
+{
+  "FormKey": "00193E:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiSugarBombsStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-2, -8, 0",
+    "Second": "2, 8, 22"
+  },
+  "Model": {
+    "File": "SetDressing\\FoodAndFoodWare\\SugarBombCereal.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,18 @@
+{
+  "FormKey": "00309A:NaiGoodneighbor.esp",
+  "VersionControl": 9329,
+  "EditorID": "NaiWoodCabinetDoorLeft",
+  "ObjectBounds": {
+    "Second": "183, 8, 250"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cabinet"
+  },
+  "Model": {
+    "File": "Architecture\\Warehouse\\WrhsDoorMed02.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "OpenSound": "02B952:Fallout4.esm",
+  "CloseSound": "02B953:Fallout4.esm"
+}

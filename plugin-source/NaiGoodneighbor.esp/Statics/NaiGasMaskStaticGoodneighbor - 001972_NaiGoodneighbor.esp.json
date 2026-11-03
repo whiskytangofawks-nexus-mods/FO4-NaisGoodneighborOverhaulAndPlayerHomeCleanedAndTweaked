@@ -1,0 +1,16 @@
+{
+  "FormKey": "001972:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiGasMaskStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-13, -8, 0",
+    "Second": "11, 12, 12"
+  },
+  "Model": {
+    "File": "Armor\\GasMask\\GasMaskGO.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

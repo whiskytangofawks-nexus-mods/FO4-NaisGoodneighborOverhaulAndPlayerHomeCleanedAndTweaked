@@ -1,0 +1,16 @@
+{
+  "FormKey": "0031BC:NaiGoodneighbor.esp",
+  "VersionControl": 9332,
+  "EditorID": "NaiCeramicPot02",
+  "ObjectBounds": {
+    "First": "-6, -6, 0",
+    "Second": "6, 6, 12"
+  },
+  "Model": {
+    "File": "NaiMeshes\\Props\\NaiCeramicPot02.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

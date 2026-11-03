@@ -1,0 +1,16 @@
+{
+  "FormKey": "002A0A:NaiGoodneighbor.esp",
+  "VersionControl": 9324,
+  "EditorID": "Eli_FernBucket",
+  "ObjectBounds": {
+    "First": "-12, -34, 0",
+    "Second": "13, 32, 31"
+  },
+  "Model": {
+    "File": "NaiMeshes\\OtherModdersStuff\\Elianora\\Buildstufz\\FernBucket.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

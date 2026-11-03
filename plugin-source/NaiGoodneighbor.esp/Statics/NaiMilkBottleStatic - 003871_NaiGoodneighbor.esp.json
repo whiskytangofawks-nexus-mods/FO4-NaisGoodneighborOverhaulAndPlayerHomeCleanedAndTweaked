@@ -1,0 +1,16 @@
+{
+  "FormKey": "003871:NaiGoodneighbor.esp",
+  "VersionControl": 9329,
+  "EditorID": "NaiMilkBottleStatic",
+  "ObjectBounds": {
+    "First": "-4, -4, 0",
+    "Second": "4, 4, 22"
+  },
+  "Model": {
+    "File": "Props\\MilkBottle\\MilkBottle_Prewar.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

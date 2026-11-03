@@ -1,0 +1,11 @@
+{
+  "FormKey": "0017B7:NaiGoodneighbor.esp",
+  "VersionControl": 9334,
+  "EditorID": "NaiArtworkSwap",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "setdressing\\signage\\advertsposters01.bgsm",
+      "ReplacementMaterial": "NaiMaterials\\Art\\NaiCommonwealthArtwork01.BGSM"
+    }
+  ]
+}

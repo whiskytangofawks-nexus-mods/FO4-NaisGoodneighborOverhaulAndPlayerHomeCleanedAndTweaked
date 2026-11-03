@@ -1,0 +1,16 @@
+{
+  "FormKey": "0031E9:NaiGoodneighbor.esp",
+  "VersionControl": 9325,
+  "EditorID": "NaiTablecloth01",
+  "ObjectBounds": {
+    "First": "-61, -41, 51",
+    "Second": "38, 37, 80"
+  },
+  "Model": {
+    "File": "NaiMeshes\\furniture\\ElisBarCounterCloth.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

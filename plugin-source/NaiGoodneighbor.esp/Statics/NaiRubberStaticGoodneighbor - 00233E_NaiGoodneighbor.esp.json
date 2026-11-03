@@ -1,0 +1,16 @@
+{
+  "FormKey": "00233E:NaiGoodneighbor.esp",
+  "VersionControl": 9333,
+  "EditorID": "NaiRubberStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-7, -2, 0",
+    "Second": "7, 2, 4"
+  },
+  "Model": {
+    "File": "Props\\Component\\Component_Rubber.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

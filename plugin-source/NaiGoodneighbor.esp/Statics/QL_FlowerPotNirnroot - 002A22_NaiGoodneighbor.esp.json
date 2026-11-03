@@ -1,0 +1,16 @@
+{
+  "FormKey": "002A22:NaiGoodneighbor.esp",
+  "VersionControl": 9324,
+  "EditorID": "QL_FlowerPotNirnroot",
+  "ObjectBounds": {
+    "First": "-12, -11, 0",
+    "Second": "12, 11, 32"
+  },
+  "Model": {
+    "File": "NaiMeshes\\OtherModdersStuff\\QueenLunara\\QL_FlowerPotNirnroot.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

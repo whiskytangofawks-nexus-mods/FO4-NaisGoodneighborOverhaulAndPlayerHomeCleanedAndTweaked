@@ -1,0 +1,15 @@
+{
+  "FormKey": "003087:NaiGoodneighbor.esp",
+  "VersionControl": 9329,
+  "EditorID": "NaiVeggieSoupLabeledSwap",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "NaiMaterials\\Props\\LidandLentilSoup.BGSM",
+      "ReplacementMaterial": "NaiMaterials\\PROPS\\LidandVeggieSoup.BGSM"
+    },
+    {
+      "OriginalMaterial": "NaiMaterials\\Props\\LabelSiltBeanStew.BGSM",
+      "ReplacementMaterial": "NaiMaterials\\PROPS\\LabelVeggieSoup.BGSM"
+    }
+  ]
+}

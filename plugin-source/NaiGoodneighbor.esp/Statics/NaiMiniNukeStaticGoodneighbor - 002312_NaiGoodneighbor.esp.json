@@ -1,0 +1,16 @@
+{
+  "FormKey": "002312:NaiGoodneighbor.esp",
+  "VersionControl": 9333,
+  "EditorID": "NaiMiniNukeStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-6, -22, -6",
+    "Second": "6, 1, 6"
+  },
+  "Model": {
+    "File": "Ammo\\FatMan\\AmmoFatMan.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

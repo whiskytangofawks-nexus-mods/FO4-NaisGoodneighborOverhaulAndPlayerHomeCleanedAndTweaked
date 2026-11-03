@@ -1,0 +1,11 @@
+{
+  "FormKey": "00179E:NaiGoodneighbor.esp",
+  "VersionControl": 9332,
+  "EditorID": "NaiTileBlock01Swap",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "NaiMaterials\\Architecture\\TileBlock01.BGSM",
+      "ReplacementMaterial": "NaiMaterials\\Architecture\\TileBlock02.BGSM"
+    }
+  ]
+}

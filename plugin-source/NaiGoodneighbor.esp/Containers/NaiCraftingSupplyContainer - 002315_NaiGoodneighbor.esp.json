@@ -1,0 +1,49 @@
+{
+  "FormKey": "002315:NaiGoodneighbor.esp",
+  "MajorRecordFlagsRaw": 134217728,
+  "VersionControl": 9337,
+  "EditorID": "NaiCraftingSupplyContainer",
+  "Fallout4MajorRecordFlags": [
+    "0x8000000"
+  ],
+  "ObjectBounds": {
+    "First": "-38, -20, 0",
+    "Second": "38, 20, 77"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Crafting Supplies"
+  },
+  "Model": {
+    "File": "SetDressing\\ModernDomestic\\ModernDomesticDresser01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "0BF425:Fallout4.esm",
+        "Count": 3
+      }
+    },
+    {
+      "Item": {
+        "Item": "0BF428:Fallout4.esm",
+        "Count": 3
+      }
+    },
+    {
+      "Item": {
+        "Item": "0BF42B:Fallout4.esm",
+        "Count": 3
+      }
+    }
+  ],
+  "Flags": [
+    "AllowSoundsWhenAnimation"
+  ],
+  "OpenSound": "0B1D33:Fallout4.esm",
+  "CloseSound": "0B1D34:Fallout4.esm",
+  "MajorFlags": [
+    "NavMeshGenerationBoundingBox"
+  ]
+}

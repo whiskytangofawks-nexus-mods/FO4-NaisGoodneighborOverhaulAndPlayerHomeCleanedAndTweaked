@@ -1,0 +1,11 @@
+{
+  "FormKey": "0023C2:NaiGoodneighbor.esp",
+  "VersionControl": 9337,
+  "EditorID": "NaiCeramicPot01Plain",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "NaiMaterials\\Props\\CeramicPot01.BGSM",
+      "ReplacementMaterial": "NaiMaterials\\PROPS\\CeramicPot01Plain.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "FormKey": "002364:NaiGoodneighbor.esp",
+  "VersionControl": 9333,
+  "EditorID": "NaiAlienToyStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-10, -6, 0",
+    "Second": "10, 5, 18"
+  },
+  "Model": {
+    "File": "Props\\AlienToy.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

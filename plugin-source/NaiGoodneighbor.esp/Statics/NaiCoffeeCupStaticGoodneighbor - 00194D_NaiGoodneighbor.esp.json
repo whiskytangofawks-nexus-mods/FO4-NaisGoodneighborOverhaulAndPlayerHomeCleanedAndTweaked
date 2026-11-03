@@ -1,0 +1,16 @@
+{
+  "FormKey": "00194D:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiCoffeeCupStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-3, -3, 0",
+    "Second": "3, 5, 7"
+  },
+  "Model": {
+    "File": "SetDressing\\Kitchen\\CoffeeCup01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

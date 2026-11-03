@@ -1,0 +1,20 @@
+{
+  "FormKey": "001817:NaiGoodneighbor.esp",
+  "VersionControl": 9337,
+  "EditorID": "NaiGlassCabinetDoor02",
+  "ObjectBounds": {
+    "First": "-12, -61, 67",
+    "Second": "-8, 60, 125"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cabinet"
+  },
+  "Model": {
+    "File": "SetDressing\\FederalistFurniture\\FederalistDisplayBoxMidTallIntactLid01.nif",
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "22DCD8:Fallout4.esm"
+  },
+  "OpenSound": "240A49:Fallout4.esm",
+  "CloseSound": "240A4A:Fallout4.esm"
+}

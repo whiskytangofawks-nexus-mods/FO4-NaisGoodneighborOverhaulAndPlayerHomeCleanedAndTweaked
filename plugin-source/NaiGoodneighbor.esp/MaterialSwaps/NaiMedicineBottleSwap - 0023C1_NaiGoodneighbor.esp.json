@@ -1,0 +1,11 @@
+{
+  "FormKey": "0023C1:NaiGoodneighbor.esp",
+  "VersionControl": 9337,
+  "EditorID": "NaiMedicineBottleSwap",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "NaiMaterials\\Props\\MedicineBottles.BGSM",
+      "ReplacementMaterial": "NaiMaterials\\PROPS\\MedicineBottles02.BGSM"
+    }
+  ]
+}

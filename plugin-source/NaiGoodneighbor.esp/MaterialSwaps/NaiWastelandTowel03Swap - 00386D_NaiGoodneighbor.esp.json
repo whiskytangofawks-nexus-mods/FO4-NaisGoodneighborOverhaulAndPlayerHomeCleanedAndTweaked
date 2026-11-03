@@ -1,0 +1,11 @@
+{
+  "FormKey": "00386D:NaiGoodneighbor.esp",
+  "VersionControl": 9329,
+  "EditorID": "NaiWastelandTowel03Swap",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "NaiMaterials\\Props\\WastelandTowels01.BGSM",
+      "ReplacementMaterial": "NaiMaterials\\PROPS\\WastelandTowels03.BGSM"
+    }
+  ]
+}

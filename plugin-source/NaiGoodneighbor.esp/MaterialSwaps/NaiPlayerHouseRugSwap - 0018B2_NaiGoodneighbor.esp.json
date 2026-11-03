@@ -1,0 +1,11 @@
+{
+  "FormKey": "0018B2:NaiGoodneighbor.esp",
+  "VersionControl": 9332,
+  "EditorID": "NaiPlayerHouseRugSwap",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "SetDressing\\PlayerHouse\\PlayerHouse_Rug01.BGSM",
+      "ReplacementMaterial": "SetDressing\\PlayerHouse_Ruin\\PlayerHouse_Ruin_Rug01.BGSM"
+    }
+  ]
+}

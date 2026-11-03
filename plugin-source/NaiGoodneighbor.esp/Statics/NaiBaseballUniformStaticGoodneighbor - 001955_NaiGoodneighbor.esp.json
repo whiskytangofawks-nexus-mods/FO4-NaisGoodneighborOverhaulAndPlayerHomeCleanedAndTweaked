@@ -1,0 +1,16 @@
+{
+  "FormKey": "001955:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiBaseballUniformStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-14, -16, 0",
+    "Second": "15, 14, 11"
+  },
+  "Model": {
+    "File": "Clothes\\BaseballUniform\\OutfitGO.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

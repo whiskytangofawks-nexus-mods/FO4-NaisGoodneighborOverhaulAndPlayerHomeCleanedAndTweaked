@@ -1,0 +1,20 @@
+{
+  "FormKey": "0022A5:NaiGoodneighbor.esp",
+  "VersionControl": 9335,
+  "EditorID": "NaiShowerButton",
+  "ObjectBounds": {
+    "First": "-6, -1, -9",
+    "Second": "6, 4, 9"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Shower Water Control"
+  },
+  "Model": {
+    "File": "Interiors\\utility\\Elevator\\ElevatorButton01\\ElevatorButton01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MarkerColor": "#00CC4C33",
+  "ActivationSound": "09FE52:Fallout4.esm",
+  "Flags": []
+}

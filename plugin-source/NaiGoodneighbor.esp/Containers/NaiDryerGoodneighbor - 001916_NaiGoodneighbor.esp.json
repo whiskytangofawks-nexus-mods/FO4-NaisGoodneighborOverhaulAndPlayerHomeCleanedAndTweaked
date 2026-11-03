@@ -1,0 +1,23 @@
+{
+  "FormKey": "001916:NaiGoodneighbor.esp",
+  "VersionControl": 9334,
+  "EditorID": "NaiDryerGoodneighbor",
+  "ObjectBounds": {
+    "First": "-31, -38, 0",
+    "Second": "29, 38, 78"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Dryer"
+  },
+  "Model": {
+    "File": "SetDressing\\PlayerHouse_Ruin\\PlayerHouse_Ruin_Dryer01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Flags": [
+    "AllowSoundsWhenAnimation",
+    "Respawns"
+  ],
+  "OpenSound": "0B1D3A:Fallout4.esm",
+  "CloseSound": "0B1D39:Fallout4.esm"
+}

@@ -1,0 +1,46 @@
+{
+  "FormKey": "00849B:NaiGoodneighbor.esp",
+  "MajorRecordFlagsRaw": 134217728,
+  "VersionControl": 9321,
+  "EditorID": "NaiPreWarRefrigerator",
+  "Fallout4MajorRecordFlags": [
+    "0x8000000"
+  ],
+  "ObjectBounds": {
+    "First": "-36, -44, 1",
+    "Second": "38, 32, 134"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Refrigerator"
+  },
+  "Model": {
+    "File": "SetDressing\\Building\\RefrigeratorBroken01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "0585A6:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "1081B9:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "06D4C2:Fallout4.esm",
+        "Count": 5
+      }
+    }
+  ],
+  "OpenSound": "03B336:Fallout4.esm",
+  "CloseSound": "03B337:Fallout4.esm",
+  "MajorFlags": [
+    "NavMeshGenerationBoundingBox"
+  ]
+}

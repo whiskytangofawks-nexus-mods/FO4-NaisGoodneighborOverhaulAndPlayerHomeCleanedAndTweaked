@@ -1,0 +1,16 @@
+{
+  "FormKey": "0028A9:NaiGoodneighbor.esp",
+  "VersionControl": 9328,
+  "EditorID": "NaiSiltBeanStewLabelled",
+  "ObjectBounds": {
+    "First": "-10, -10, 0",
+    "Second": "10, 10, 26"
+  },
+  "Model": {
+    "File": "NaiMeshes\\Props\\NaiGlassJarwithFillingLabeled.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

@@ -1,0 +1,16 @@
+{
+  "FormKey": "001980:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiCatMeatStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-8, -5, 0",
+    "Second": "9, 5, 5"
+  },
+  "Model": {
+    "File": "SetDressing\\CatMeat\\CatMeat.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}

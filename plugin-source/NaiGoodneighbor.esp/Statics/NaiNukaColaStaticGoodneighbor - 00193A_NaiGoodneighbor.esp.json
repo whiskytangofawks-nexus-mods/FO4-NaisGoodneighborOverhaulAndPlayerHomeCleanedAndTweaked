@@ -1,0 +1,16 @@
+{
+  "FormKey": "00193A:NaiGoodneighbor.esp",
+  "VersionControl": 9323,
+  "EditorID": "NaiNukaColaStaticGoodneighbor",
+  "ObjectBounds": {
+    "First": "-4, -4, 1",
+    "Second": "4, 4, 22"
+  },
+  "Model": {
+    "File": "Props\\NukaColaBottleFull.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MaxAngle": 90.0,
+  "LeafAmplitude": 1.0,
+  "LeafFrequency": 1.0
+}
