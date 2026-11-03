@@ -9,7 +9,7 @@
   ],
   "Name": {
     "TargetLanguage": "English",
-    "Value": "GoodneighborApartment"
+    "Value": "Goodneighbor Apartment"
   },
   "Flags": [
     "IsInteriorCell",
@@ -10228,14 +10228,6 @@
     },
     {
       "MutagenObjectType": "PlacedObject",
-      "FormKey": "0017BD:NaiGoodneighbor.esp",
-      "VersionControl": 9332,
-      "Base": "20F446:Fallout4.esm",
-      "Position": "24, -648, 456",
-      "Rotation": "0, -0, 2.700001"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
       "FormKey": "0017BE:NaiGoodneighbor.esp",
       "VersionControl": 9332,
       "Base": "0017C1:NaiGoodneighbor.esp",
@@ -11830,7 +11822,7 @@
       "MutagenObjectType": "PlacedNpc",
       "FormKey": "0019F0:NaiGoodneighbor.esp",
       "VersionControl": 9332,
-      "Base": "0019EB:NaiGoodneighbor.esp",
+      "Base": "1A0065:Fallout4.esm",
       "LevelModifier": "Easy",
       "Position": "107.77295, -1098.0292, 328.10776",
       "Rotation": "-0, 0, 5.783187"
@@ -11839,7 +11831,7 @@
       "MutagenObjectType": "PlacedNpc",
       "FormKey": "0019F1:NaiGoodneighbor.esp",
       "VersionControl": 9332,
-      "Base": "0019EB:NaiGoodneighbor.esp",
+      "Base": "1A0065:Fallout4.esm",
       "LevelModifier": "Easy",
       "Position": "-9.191067, -1096.927, 72.086334",
       "Rotation": "-0, 0, 0.40000227"
@@ -14351,35 +14343,6 @@
       "MutagenObjectType": "PlacedObject",
       "FormKey": "002E9A:NaiGoodneighbor.esp",
       "VersionControl": 9337,
-      "VirtualMachineAdapter": {
-        "Scripts": [
-          {
-            "Name": "NaiShowerScriptAgain",
-            "Properties": [
-              {
-                "MutagenObjectType": "ScriptObjectProperty",
-                "Name": "messageToDisplay",
-                "Object": "002E99:NaiGoodneighbor.esp"
-              },
-              {
-                "MutagenObjectType": "ScriptObjectProperty",
-                "Name": "SpellToCast",
-                "Object": "002E9D:NaiGoodneighbor.esp"
-              },
-              {
-                "MutagenObjectType": "ScriptObjectProperty",
-                "Name": "ShowerToggleMarkerREAL",
-                "Object": "002E9F:NaiGoodneighbor.esp"
-              },
-              {
-                "MutagenObjectType": "ScriptObjectProperty",
-                "Name": "PlayerRef",
-                "Object": "000014:Fallout4.esm"
-              }
-            ]
-          }
-        ]
-      },
       "Base": "0022A5:NaiGoodneighbor.esp",
       "Position": "-785.2809, -1071.8285, 693.4311",
       "Rotation": "3.5762793E-07, 6.2584877E-07, 3.1415925"

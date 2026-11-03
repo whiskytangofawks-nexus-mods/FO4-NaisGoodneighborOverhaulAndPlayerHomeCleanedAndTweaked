@@ -4736,17 +4736,6 @@
     },
     {
       "MutagenObjectType": "PlacedObject",
-      "FormKey": "237C79:Fallout4.esm",
-      "VersionControl": 9317,
-      "Version2": 1,
-      "Base": "1E4626:Fallout4.esm",
-      "Layer": "10681C:Fallout4.esm",
-      "LocationReference": "022610:Fallout4.esm",
-      "Position": "22576, -8056, 1520",
-      "Rotation": "1.5709147, -0.0004738201, 1.570796"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
       "FormKey": "237C7A:Fallout4.esm",
       "MajorRecordFlagsRaw": 2048,
       "VersionControl": 9336,
