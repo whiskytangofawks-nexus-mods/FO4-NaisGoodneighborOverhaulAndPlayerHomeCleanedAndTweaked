@@ -4,6 +4,7 @@
 {"kind":"installationFile","name":"Nai Goodneighbor Overhaul and Player Home 2k-30736-1-0.7z","packageVersion":"1.0.0.0","size":530399781,"hash":"ul84+rgzjFs=","host":{"nexus":{"game":"fallout4","mod":30736,"file":125410}}}
 ],
 "files":{
+".gitattributes":"TarpqNMvNBg=",
 "NaiGoodneighbor - Main.BA2":"bFqjCGd4W7o=",
 "NaiGoodneighbor - Textures.BA2":"LTqmlLGXcSk="
 }
