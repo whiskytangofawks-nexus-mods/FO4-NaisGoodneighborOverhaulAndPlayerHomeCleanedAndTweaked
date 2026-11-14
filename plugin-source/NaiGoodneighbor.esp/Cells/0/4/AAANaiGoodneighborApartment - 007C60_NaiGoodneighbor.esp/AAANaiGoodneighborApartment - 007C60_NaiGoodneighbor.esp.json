@@ -10228,6 +10228,14 @@
     },
     {
       "MutagenObjectType": "PlacedObject",
+      "FormKey": "0017BD:NaiGoodneighbor.esp",
+      "VersionControl": 9332,
+      "Base": "20F446:Fallout4.esm",
+      "Position": "24, -648, 456",
+      "Rotation": "0, -0, 2.700001"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
       "FormKey": "0017BE:NaiGoodneighbor.esp",
       "VersionControl": 9332,
       "Base": "0017C1:NaiGoodneighbor.esp",
