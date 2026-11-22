@@ -1,0 +1,18 @@
+{
+  "ModKey": "NaiGoodneighbor.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Stats": {
+      "Version": 0.95
+    },
+    "Author": "NaiRae",
+    "Description": "Lore Friendly Goodneighbor overhaul that focuses on blending in with the vanilla game - with a very pretty player home fully decked out in static decor, custom furntiture, and connected workbenches.",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      }
+    ],
+    "INTV": "0x01000000"
+  }
+}

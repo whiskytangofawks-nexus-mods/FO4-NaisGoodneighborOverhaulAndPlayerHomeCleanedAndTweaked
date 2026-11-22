@@ -12,43 +12,33 @@
   ],
   "UniqueActorReferencesAdded": [
     {
-      "Actor": "15DE73:Fallout4.esm",
-      "Ref": "15DE74:Fallout4.esm",
-      "Location": "022610:Fallout4.esm"
+      "Actor": "022613:Fallout4.esm",
+      "Ref": "022615:Fallout4.esm",
+      "Location": "02260F:Fallout4.esm"
     },
     {
-      "Actor": "1A0422:Fallout4.esm",
-      "Ref": "1A0424:Fallout4.esm",
-      "Location": "022610:Fallout4.esm"
+      "Actor": "022616:Fallout4.esm",
+      "Ref": "022618:Fallout4.esm",
+      "Location": "02260F:Fallout4.esm"
     },
     {
-      "Actor": "0DED2B:Fallout4.esm",
-      "Ref": "116849:Fallout4.esm",
-      "Location": "022610:Fallout4.esm"
+      "Actor": "022687:Fallout4.esm",
+      "Ref": "022688:Fallout4.esm",
+      "Location": "02267F:Fallout4.esm"
     },
     {
-      "Actor": "027684:Fallout4.esm",
-      "Ref": "02768A:Fallout4.esm",
-      "Location": "022610:Fallout4.esm"
+      "Actor": "02268A:Fallout4.esm",
+      "Ref": "02268B:Fallout4.esm",
+      "Location": "02267F:Fallout4.esm"
     },
     {
-      "Actor": "002FD4:NaiGoodneighbor.esp",
-      "Ref": "005D7A:NaiGoodneighbor.esp",
-      "Location": "022610:Fallout4.esm"
+      "Actor": "02268C:Fallout4.esm",
+      "Ref": "02268E:Fallout4.esm",
+      "Location": "02267F:Fallout4.esm"
     },
     {
-      "Actor": "0228CE:Fallout4.esm",
-      "Ref": "0228CF:Fallout4.esm",
-      "Location": "022610:Fallout4.esm"
-    },
-    {
-      "Actor": "031FB3:Fallout4.esm",
-      "Ref": "031FB4:Fallout4.esm",
-      "Location": "0226D7:Fallout4.esm"
-    },
-    {
-      "Actor": "0226DF:Fallout4.esm",
-      "Ref": "0226E0:Fallout4.esm",
+      "Actor": "0226D9:Fallout4.esm",
+      "Ref": "0226DA:Fallout4.esm",
       "Location": "0226D7:Fallout4.esm"
     },
     {
@@ -57,18 +47,8 @@
       "Location": "0226D7:Fallout4.esm"
     },
     {
-      "Actor": "0226D9:Fallout4.esm",
-      "Ref": "0226DA:Fallout4.esm",
-      "Location": "0226D7:Fallout4.esm"
-    },
-    {
-      "Actor": "10C64F:Fallout4.esm",
-      "Ref": "10C650:Fallout4.esm",
-      "Location": "0226D7:Fallout4.esm"
-    },
-    {
-      "Actor": "01A255:Fallout4.esm",
-      "Ref": "181E01:Fallout4.esm",
+      "Actor": "0226DF:Fallout4.esm",
+      "Ref": "0226E0:Fallout4.esm",
       "Location": "0226D7:Fallout4.esm"
     },
     {
@@ -77,9 +57,44 @@
       "Location": "0226D7:Fallout4.esm"
     },
     {
-      "Actor": "02268C:Fallout4.esm",
-      "Ref": "02268E:Fallout4.esm",
-      "Location": "02267F:Fallout4.esm"
+      "Actor": "0228A5:Fallout4.esm",
+      "Ref": "0228A6:Fallout4.esm",
+      "Location": "0228A4:Fallout4.esm"
+    },
+    {
+      "Actor": "0228AA:Fallout4.esm",
+      "Ref": "0228AC:Fallout4.esm",
+      "Location": "0228A4:Fallout4.esm"
+    },
+    {
+      "Actor": "0228CE:Fallout4.esm",
+      "Ref": "0228CF:Fallout4.esm",
+      "Location": "022610:Fallout4.esm"
+    },
+    {
+      "Actor": "027684:Fallout4.esm",
+      "Ref": "02768A:Fallout4.esm",
+      "Location": "022610:Fallout4.esm"
+    },
+    {
+      "Actor": "031FB3:Fallout4.esm",
+      "Ref": "031FB4:Fallout4.esm",
+      "Location": "0226D7:Fallout4.esm"
+    },
+    {
+      "Actor": "033585:Fallout4.esm",
+      "Ref": "033587:Fallout4.esm",
+      "Location": "0226AE:Fallout4.esm"
+    },
+    {
+      "Actor": "09A680:Fallout4.esm",
+      "Ref": "09A683:Fallout4.esm",
+      "Location": "0228A4:Fallout4.esm"
+    },
+    {
+      "Actor": "10C64F:Fallout4.esm",
+      "Ref": "10C650:Fallout4.esm",
+      "Location": "0226D7:Fallout4.esm"
     },
     {
       "Actor": "115E9B:Fallout4.esm",
@@ -97,9 +112,24 @@
       "Location": "02267F:Fallout4.esm"
     },
     {
-      "Actor": "022687:Fallout4.esm",
-      "Ref": "022688:Fallout4.esm",
-      "Location": "02267F:Fallout4.esm"
+      "Actor": "0DED2B:Fallout4.esm",
+      "Ref": "116849:Fallout4.esm",
+      "Location": "022610:Fallout4.esm"
+    },
+    {
+      "Actor": "15DE73:Fallout4.esm",
+      "Ref": "15DE74:Fallout4.esm",
+      "Location": "022610:Fallout4.esm"
+    },
+    {
+      "Actor": "01A255:Fallout4.esm",
+      "Ref": "181E01:Fallout4.esm",
+      "Location": "0226D7:Fallout4.esm"
+    },
+    {
+      "Actor": "1A0422:Fallout4.esm",
+      "Ref": "1A0424:Fallout4.esm",
+      "Location": "022610:Fallout4.esm"
     },
     {
       "Actor": "1D1F46:Fallout4.esm",
@@ -117,203 +147,17 @@
       "Location": "02267F:Fallout4.esm"
     },
     {
-      "Actor": "02268A:Fallout4.esm",
-      "Ref": "02268B:Fallout4.esm",
-      "Location": "02267F:Fallout4.esm"
-    },
-    {
-      "Actor": "033585:Fallout4.esm",
-      "Ref": "033587:Fallout4.esm",
-      "Location": "0226AE:Fallout4.esm"
-    },
-    {
-      "Actor": "022616:Fallout4.esm",
-      "Ref": "022618:Fallout4.esm",
-      "Location": "02260F:Fallout4.esm"
-    },
-    {
-      "Actor": "022613:Fallout4.esm",
-      "Ref": "022615:Fallout4.esm",
-      "Location": "02260F:Fallout4.esm"
-    },
-    {
-      "Actor": "0228A5:Fallout4.esm",
-      "Ref": "0228A6:Fallout4.esm",
-      "Location": "0228A4:Fallout4.esm"
-    },
-    {
-      "Actor": "09A680:Fallout4.esm",
-      "Ref": "09A683:Fallout4.esm",
-      "Location": "0228A4:Fallout4.esm"
-    },
-    {
-      "Actor": "0228AA:Fallout4.esm",
-      "Ref": "0228AC:Fallout4.esm",
-      "Location": "0228A4:Fallout4.esm"
+      "Actor": "002FD4:NaiGoodneighbor.esp",
+      "Ref": "005D7A:NaiGoodneighbor.esp",
+      "Location": "022610:Fallout4.esm"
     }
   ],
   "LocationRefTypeReferencesAdded": [
-    {
-      "LocationRefType": "0470E8:Fallout4.esm",
-      "Ref": "11A2F1:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -2"
-    },
-    {
-      "LocationRefType": "003956:Fallout4.esm",
-      "Ref": "022953:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -4"
-    },
-    {
-      "LocationRefType": "003956:Fallout4.esm",
-      "Ref": "02768A:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -4"
-    },
-    {
-      "LocationRefType": "18B99A:Fallout4.esm",
-      "Ref": "1B19CA:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "18B99A:Fallout4.esm",
-      "Ref": "1B0272:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "07828C:Fallout4.esm",
-      "Ref": "19D370:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "003956:Fallout4.esm",
-      "Ref": "0228CF:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "18B99A:Fallout4.esm",
-      "Ref": "04F04A:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "18B99A:Fallout4.esm",
-      "Ref": "04F048:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "18B99A:Fallout4.esm",
-      "Ref": "023349:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "18B999:Fallout4.esm",
-      "Ref": "088747:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "18B999:Fallout4.esm",
-      "Ref": "088746:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "1641FC:Fallout4.esm",
-      "Ref": "088746:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "18B999:Fallout4.esm",
-      "Ref": "088745:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "18B999:Fallout4.esm",
-      "Ref": "088744:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "18B99A:Fallout4.esm",
-      "Ref": "023354:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "18B99A:Fallout4.esm",
-      "Ref": "115CF2:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "18B999:Fallout4.esm",
-      "Ref": "115CFE:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "1641FB:Fallout4.esm",
-      "Ref": "115CFE:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "02271F:Fallout4.esm",
-      "Ref": "022628:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "01F40F:Fallout4.esm",
-      "Ref": "023356:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "038C13:Fallout4.esm",
-      "Ref": "084EB2:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
     {
       "LocationRefType": "2388ED:Fallout4.esm",
       "Ref": "024F63:Fallout4.esm",
       "Location": "054BD5:Fallout4.esm",
       "Grid": "4, -3"
-    },
-    {
-      "LocationRefType": "18B99A:Fallout4.esm",
-      "Ref": "1B19CA:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "18B99A:Fallout4.esm",
-      "Ref": "1B0272:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -3"
-    },
-    {
-      "LocationRefType": "003956:Fallout4.esm",
-      "Ref": "022953:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -4"
-    },
-    {
-      "LocationRefType": "003956:Fallout4.esm",
-      "Ref": "02768A:Fallout4.esm",
-      "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -4"
     },
     {
       "LocationRefType": "2388ED:Fallout4.esm",
@@ -334,14 +178,8 @@
       "Grid": "4, -3"
     },
     {
-      "LocationRefType": "02DFE7:Fallout4.esm",
-      "Ref": "223E94:Fallout4.esm",
-      "Location": "00003C:Fallout4.esm",
-      "Grid": "4, -3"
-    },
-    {
       "LocationRefType": "02E508:Fallout4.esm",
-      "Ref": "223E8E:Fallout4.esm",
+      "Ref": "223E8B:Fallout4.esm",
       "Location": "00003C:Fallout4.esm",
       "Grid": "4, -3"
     },
@@ -353,26 +191,50 @@
     },
     {
       "LocationRefType": "02E508:Fallout4.esm",
-      "Ref": "223E8B:Fallout4.esm",
+      "Ref": "223E8E:Fallout4.esm",
       "Location": "00003C:Fallout4.esm",
       "Grid": "4, -3"
     },
     {
-      "LocationRefType": "02DFF4:Fallout4.esm",
-      "Ref": "223E6E:Fallout4.esm",
+      "LocationRefType": "02DFE7:Fallout4.esm",
+      "Ref": "223E94:Fallout4.esm",
       "Location": "00003C:Fallout4.esm",
+      "Grid": "4, -3"
+    },
+    {
+      "LocationRefType": "003956:Fallout4.esm",
+      "Ref": "022953:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
       "Grid": "5, -4"
     },
     {
-      "LocationRefType": "02DFF4:Fallout4.esm",
-      "Ref": "223E6D:Fallout4.esm",
-      "Location": "00003C:Fallout4.esm",
+      "LocationRefType": "003956:Fallout4.esm",
+      "Ref": "022953:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
       "Grid": "5, -4"
     },
     {
-      "LocationRefType": "02DFF4:Fallout4.esm",
-      "Ref": "223E6C:Fallout4.esm",
-      "Location": "00003C:Fallout4.esm",
+      "LocationRefType": "003956:Fallout4.esm",
+      "Ref": "022953:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -4"
+    },
+    {
+      "LocationRefType": "003956:Fallout4.esm",
+      "Ref": "02768A:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -4"
+    },
+    {
+      "LocationRefType": "003956:Fallout4.esm",
+      "Ref": "02768A:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -4"
+    },
+    {
+      "LocationRefType": "003956:Fallout4.esm",
+      "Ref": "02768A:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
       "Grid": "5, -4"
     },
     {
@@ -384,6 +246,24 @@
     {
       "LocationRefType": "02271F:Fallout4.esm",
       "Ref": "06F2C4:Fallout4.esm",
+      "Location": "00003C:Fallout4.esm",
+      "Grid": "5, -4"
+    },
+    {
+      "LocationRefType": "02DFF4:Fallout4.esm",
+      "Ref": "223E6C:Fallout4.esm",
+      "Location": "00003C:Fallout4.esm",
+      "Grid": "5, -4"
+    },
+    {
+      "LocationRefType": "02DFF4:Fallout4.esm",
+      "Ref": "223E6D:Fallout4.esm",
+      "Location": "00003C:Fallout4.esm",
+      "Grid": "5, -4"
+    },
+    {
+      "LocationRefType": "02DFF4:Fallout4.esm",
+      "Ref": "223E6E:Fallout4.esm",
       "Location": "00003C:Fallout4.esm",
       "Grid": "5, -4"
     },
@@ -406,20 +286,20 @@
       "Grid": "5, -4"
     },
     {
-      "LocationRefType": "003956:Fallout4.esm",
-      "Ref": "02768A:Fallout4.esm",
+      "LocationRefType": "02271F:Fallout4.esm",
+      "Ref": "022628:Fallout4.esm",
       "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -4"
+      "Grid": "5, -3"
     },
     {
       "LocationRefType": "003956:Fallout4.esm",
-      "Ref": "022953:Fallout4.esm",
+      "Ref": "0228CF:Fallout4.esm",
       "Location": "054BD5:Fallout4.esm",
-      "Grid": "5, -4"
+      "Grid": "5, -3"
     },
     {
-      "LocationRefType": "18B99A:Fallout4.esm",
-      "Ref": "023354:Fallout4.esm",
+      "LocationRefType": "003956:Fallout4.esm",
+      "Ref": "0228CF:Fallout4.esm",
       "Location": "054BD5:Fallout4.esm",
       "Grid": "5, -3"
     },
@@ -436,24 +316,136 @@
       "Grid": "5, -3"
     },
     {
-      "LocationRefType": "003956:Fallout4.esm",
-      "Ref": "0228CF:Fallout4.esm",
+      "LocationRefType": "18B99A:Fallout4.esm",
+      "Ref": "023349:Fallout4.esm",
       "Location": "054BD5:Fallout4.esm",
       "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "18B99A:Fallout4.esm",
+      "Ref": "023354:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "18B99A:Fallout4.esm",
+      "Ref": "023354:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "01F40F:Fallout4.esm",
+      "Ref": "023356:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "18B99A:Fallout4.esm",
+      "Ref": "04F048:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "18B99A:Fallout4.esm",
+      "Ref": "04F04A:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "038C13:Fallout4.esm",
+      "Ref": "084EB2:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "18B999:Fallout4.esm",
+      "Ref": "088744:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "18B999:Fallout4.esm",
+      "Ref": "088745:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "18B999:Fallout4.esm",
+      "Ref": "088746:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "1641FC:Fallout4.esm",
+      "Ref": "088746:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "18B999:Fallout4.esm",
+      "Ref": "088747:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "18B99A:Fallout4.esm",
+      "Ref": "115CF2:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "18B999:Fallout4.esm",
+      "Ref": "115CFE:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "1641FB:Fallout4.esm",
+      "Ref": "115CFE:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "07828C:Fallout4.esm",
+      "Ref": "19D370:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "18B99A:Fallout4.esm",
+      "Ref": "1B0272:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "18B99A:Fallout4.esm",
+      "Ref": "1B0272:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "18B99A:Fallout4.esm",
+      "Ref": "1B19CA:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "18B99A:Fallout4.esm",
+      "Ref": "1B19CA:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -3"
+    },
+    {
+      "LocationRefType": "0470E8:Fallout4.esm",
+      "Ref": "11A2F1:Fallout4.esm",
+      "Location": "054BD5:Fallout4.esm",
+      "Grid": "5, -2"
     }
   ],
   "InitiallyDisabledReferencesAdded": [
     "15DE74:Fallout4.esm"
   ],
   "EnableParentReferencesAdded": [
-    {
-      "Actor": "1A0424:Fallout4.esm",
-      "Ref": "1A0425:Fallout4.esm"
-    },
-    {
-      "Actor": "116849:Fallout4.esm",
-      "Ref": "128CF4:Fallout4.esm"
-    },
     {
       "Actor": "066648:Fallout4.esm",
       "Ref": "1C26C2:Fallout4.esm",
@@ -463,6 +455,14 @@
       "Actor": "023348:Fallout4.esm",
       "Ref": "1A0425:Fallout4.esm",
       "Grid": "-2778, -26623"
+    },
+    {
+      "Actor": "116849:Fallout4.esm",
+      "Ref": "128CF4:Fallout4.esm"
+    },
+    {
+      "Actor": "1A0424:Fallout4.esm",
+      "Ref": "1A0425:Fallout4.esm"
     }
   ],
   "Name": {

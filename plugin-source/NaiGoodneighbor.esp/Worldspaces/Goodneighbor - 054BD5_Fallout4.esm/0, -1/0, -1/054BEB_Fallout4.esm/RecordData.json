@@ -1,0 +1,41 @@
+{
+  "FormKey": "054BEB:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 9337,
+  "Version2": 8,
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "HasWater"
+  ],
+  "PreVisFilesTimestamp": 9337,
+  "InPreVisFileOf": "054BE5:Fallout4.esm",
+  "PreCombinedFilesTimestamp": 9337,
+  "Grid": {
+    "Point": "5, -5",
+    "Flags": "-187484672"
+  },
+  "WaterHeight": 3.4028235E+38,
+  "Regions": [
+    "117EBA:Fallout4.esm"
+  ],
+  "CombinedMeshes": [
+    365155132,
+    1046083416
+  ],
+  "CombinedMeshReferences": [
+    {
+      "Reference": "104195:Fallout4.esm",
+      "CombinedMesh": 365155132
+    },
+    {
+      "Reference": "104196:Fallout4.esm",
+      "CombinedMesh": 1046083416
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

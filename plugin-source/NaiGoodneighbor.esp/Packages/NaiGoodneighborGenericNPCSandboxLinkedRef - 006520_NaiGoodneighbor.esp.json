@@ -57,12 +57,6 @@
       }
     },
     {
-      "Key": 12,
-      "Value": {
-        "MutagenObjectType": "PackageDataBool"
-      }
-    },
-    {
       "Key": 5,
       "Value": {
         "MutagenObjectType": "PackageDataBool",
@@ -97,16 +91,22 @@
       }
     },
     {
+      "Key": 10,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool"
+      }
+    },
+    {
+      "Key": 12,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool"
+      }
+    },
+    {
       "Key": 14,
       "Value": {
         "MutagenObjectType": "PackageDataBool",
         "Data": true
-      }
-    },
-    {
-      "Key": 10,
-      "Value": {
-        "MutagenObjectType": "PackageDataBool"
       }
     },
     {

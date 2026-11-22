@@ -1,0 +1,23 @@
+{
+  "FormKey": "23F867:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 9337,
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "HasWater"
+  ],
+  "PreVisFilesTimestamp": 9337,
+  "InPreVisFileOf": "054BFB:Fallout4.esm",
+  "PreCombinedFilesTimestamp": 9337,
+  "Grid": {
+    "Point": "2, 1",
+    "Flags": "-187484672"
+  },
+  "WaterHeight": 3.4028235E+38,
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

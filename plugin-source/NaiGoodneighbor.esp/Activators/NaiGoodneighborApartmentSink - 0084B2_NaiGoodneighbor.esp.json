@@ -9,17 +9,17 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FountainStart",
+            "Object": "0B24A3:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "ahhhSoundFemale"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "ahhhSoundMale",
             "Object": "0B24A4:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "FountainStart",
-            "Object": "0B24A3:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
